@@ -1,0 +1,14 @@
+.inputText {
+    width: min(100%, 400px);
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 12px 22px 14px;
+    overflow-wrap: anywhere;
+    background: #252936;
+    color: #ffffff;
+    text-align: right;
+    font: 500 clamp(2rem, 8vw, 2.5rem)/1 Georgia, serif;
+    letter-spacing: 0.03em;
+}
