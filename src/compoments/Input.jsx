@@ -1,9 +1,17 @@
-import React from 'react'
-import './Input.css'
-const Input = ({input}) => {
-  return (
-    <div className='inputText' aria-label='Current input'>{input}</div>
-  )
-}
+import React from "react";
+import "./Input.css";
 
-export default Input
+const Input = ({ input }) => {
+  return (
+    <div
+      className="inputText"
+      aria-label="Current input"
+      role="status"
+      aria-live="polite"
+    >
+      {input}
+    </div>
+  );
+};
+
+export default Input;

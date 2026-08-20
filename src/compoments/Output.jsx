@@ -1,10 +1,16 @@
-import React from 'react'
-import './Output.css'
-const Output = ({output}) => {
-  
-  return (
-    <div className='outputText' aria-label='Previous result'>{output}</div>
-  )
-}
+import React from "react";
+import "./Output.css";
 
-export default Output
+const Output = ({ output }) => {
+  return (
+    <div
+      className="outputText"
+      aria-label="Previous calculation"
+      aria-live="polite"
+    >
+      {output}
+    </div>
+  );
+};
+
+export default Output;
